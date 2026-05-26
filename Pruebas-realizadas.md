@@ -1,0 +1,575 @@
+# Pruebas realizadas
+
+Esta página reúne las pruebas funcionales realizadas para validar el funcionamiento del proyecto ProviEmplea.
+
+Las pruebas fueron realizadas principalmente desde:
+
+- Swagger UI para validar el backend.
+- Navegador web para validar el frontend.
+- phpMyAdmin para revisar la base de datos.
+- Terminal/CMD para verificar ejecución de backend y frontend.
+
+> Nota: En este proyecto no se utilizó Postman como herramienta principal de evidencia. La validación se realizó mediante Swagger UI y pruebas desde el frontend conectado al backend.
+
+---
+
+## 1. Backend levantado correctamente
+
+Se levantó el backend desde la carpeta:
+
+```txt
+eva3-backend-main/src
+```
+
+Comando utilizado:
+
+```bash
+npm.cmd start
+```
+
+Resultado esperado:
+
+```txt
+Servidor ejecutándose en puerto 3000
+```
+
+**Evidencia:**
+
+```txt
+Captura 01 - Backend ejecutándose en terminal
+```
+<img width="566" height="370" alt="image" src="https://github.com/user-attachments/assets/6df573aa-8d4c-4fa8-9cad-0acf7d8e38f8" />
+<img width="840" height="317" alt="image" src="https://github.com/user-attachments/assets/010c1830-b299-43d5-a7be-5b9708dc3124" />
+
+---
+
+## 2. Swagger UI funcionando
+
+Se verificó que Swagger UI cargara correctamente desde:
+
+```txt
+http://localhost:3000/api-docs/
+```
+
+Swagger permite revisar los endpoints documentados del backend y validar las operaciones principales.
+
+**Evidencia sugerida:**
+
+```txt
+Captura 02 - Swagger UI abierto
+```
+
+Insertar captura aquí.
+
+---
+
+## 3. Frontend levantado correctamente
+
+Se levantó el frontend desde la carpeta:
+
+```txt
+eva3-frontend-main
+```
+
+Comando utilizado:
+
+```bash
+npm.cmd run dev
+```
+
+Resultado esperado:
+
+```txt
+http://localhost:5173
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 03 - Frontend ejecutándose en terminal
+```
+
+Insertar captura aquí.
+
+---
+
+## 4. Página inicial del sistema
+
+Se verificó que la página inicial de ProviEmplea cargara correctamente desde:
+
+```txt
+http://localhost:5173
+```
+
+Esta pantalla permite acceder al inicio de sesión del sistema.
+
+**Evidencia sugerida:**
+
+```txt
+Captura 04 - Página inicial del frontend
+```
+
+Insertar captura aquí.
+
+---
+
+## 5. Prueba de login
+
+Se probaron los tres usuarios demo del sistema.
+
+| Rol | Correo | Contraseña | Resultado |
+|---|---|---|---|
+| Administrador | admin@proviemplea.cl | admin123 | Acceso correcto |
+| Empresa | empresa@proviemplea.cl | empresa123 | Acceso correcto |
+| Persona inscrita | talento@proviemplea.cl | talento123 | Acceso correcto |
+
+Resultado esperado:
+
+```txt
+Cada usuario ingresa al panel correspondiente según su rol.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 05 - Login del sistema
+```
+
+Insertar captura aquí.
+
+---
+
+## 6. Panel administrador municipal
+
+Se ingresó con el usuario administrador:
+
+```txt
+admin@proviemplea.cl
+admin123
+```
+
+El sistema redirigió correctamente al panel administrador.
+
+Desde este rol se revisaron los módulos:
+
+- Talentos.
+- Empresas.
+- Solicitudes.
+- Seguimientos.
+
+**Evidencia sugerida:**
+
+```txt
+Captura 06 - Panel administrador
+```
+
+Insertar captura aquí.
+
+---
+
+## 7. Módulo Talentos
+
+Se revisó el módulo de gestión de talentos desde el rol administrador.
+
+Funcionalidades validadas:
+
+- Listar talentos.
+- Ver detalle.
+- Crear talento.
+- Editar talento.
+- Validar perfil.
+- Eliminar registro.
+
+Resultado esperado:
+
+```txt
+El administrador puede gestionar perfiles laborales de personas inscritas.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 07 - Módulo Talentos
+```
+
+Insertar captura aquí.
+
+---
+
+## 8. Módulo Empresas
+
+Se revisó el módulo de gestión de empresas desde el rol administrador.
+
+Funcionalidades validadas:
+
+- Listar empresas.
+- Ver detalle.
+- Crear empresa.
+- Editar empresa.
+- Validar empresa.
+- Eliminar registro.
+
+Resultado esperado:
+
+```txt
+El administrador puede gestionar empresas participantes del sistema.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 08 - Módulo Empresas
+```
+
+Insertar captura aquí.
+
+---
+
+## 9. Módulo Solicitudes
+
+Se revisó el módulo de solicitudes desde el rol administrador.
+
+Funcionalidades validadas:
+
+- Listar solicitudes.
+- Ver detalle de solicitud.
+- Aprobar solicitud.
+- Rechazar solicitud.
+
+Resultado esperado:
+
+```txt
+El administrador municipal puede aprobar o rechazar solicitudes de contacto.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 09 - Módulo Solicitudes
+```
+
+Insertar captura aquí.
+
+---
+
+## 10. Módulo Seguimientos
+
+Se revisó el módulo de seguimientos desde el rol administrador.
+
+Funcionalidades validadas:
+
+- Listar seguimientos.
+- Ver detalle.
+- Crear nuevo seguimiento.
+- Asociar seguimiento a solicitud, empresa y talento.
+
+Resultado esperado:
+
+```txt
+El sistema permite registrar avances del proceso laboral como bitácora.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 10 - Módulo Seguimientos
+```
+
+Insertar captura aquí.
+
+---
+
+## 11. Portal empresa
+
+Se ingresó con el usuario empresa:
+
+```txt
+empresa@proviemplea.cl
+empresa123
+```
+
+El sistema redirigió correctamente al portal empresa.
+
+Desde este rol se revisaron los módulos:
+
+- Buscar talentos.
+- Mis solicitudes.
+- Contacto aprobado.
+
+**Evidencia sugerida:**
+
+```txt
+Captura 11 - Portal empresa
+```
+
+Insertar captura aquí.
+
+---
+
+## 12. Búsqueda de talentos con CV Ciego
+
+Desde el portal empresa se revisó la vista:
+
+```txt
+/buscar-talentos
+```
+
+Se validó que la empresa pueda revisar perfiles laborales sin acceder directamente a datos personales.
+
+Datos visibles:
+
+- Área profesional.
+- Nivel educacional.
+- Experiencia.
+- Competencias.
+- Pretensión de renta.
+- Estado del perfil.
+
+Datos protegidos antes de aprobación:
+
+- Nombre.
+- RUT.
+- Correo.
+- Teléfono.
+
+Resultado esperado:
+
+```txt
+La empresa puede revisar perfiles laborales bajo modalidad de CV Ciego.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 12 - Buscar talentos con CV Ciego
+```
+
+Insertar captura aquí.
+
+---
+
+## 13. Solicitud de contacto
+
+Desde la vista Buscar talentos, la empresa puede enviar una solicitud de contacto.
+
+Resultado esperado:
+
+```txt
+La solicitud queda registrada y en estado pendiente o en revisión municipal.
+```
+
+También se validó que el sistema controle solicitudes duplicadas pendientes para la misma empresa y talento.
+
+**Evidencia sugerida:**
+
+```txt
+Captura 13 - Solicitud de contacto enviada
+```
+
+Insertar captura aquí.
+
+---
+
+## 14. Mis solicitudes
+
+Desde el portal empresa se revisó la vista:
+
+```txt
+/mis-solicitudes
+```
+
+Esta vista permite consultar el estado de las solicitudes realizadas por la empresa.
+
+Estados posibles:
+
+- En revisión.
+- Aprobada.
+- Rechazada.
+
+Resultado esperado:
+
+```txt
+La empresa puede revisar el avance de sus solicitudes sin modificar decisiones municipales.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 14 - Mis solicitudes de empresa
+```
+
+Insertar captura aquí.
+
+---
+
+## 15. Contacto aprobado
+
+Se revisó la vista:
+
+```txt
+/contacto-aprobado
+```
+
+Esta vista permite consultar los datos de contacto solo cuando la solicitud fue aprobada por la Municipalidad.
+
+Resultado esperado:
+
+```txt
+El contacto solo se muestra si la solicitud está aprobada.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 15 - Contacto autorizado visible
+```
+
+Insertar captura aquí.
+
+---
+
+## 16. Portal persona inscrita
+
+Se ingresó con el usuario talento/persona inscrita:
+
+```txt
+talento@proviemplea.cl
+talento123
+```
+
+Se verificó la vista informativa:
+
+```txt
+/talento
+```
+
+Esta vista muestra el espacio laboral de la persona inscrita, estado general del perfil y explicación de la protección de datos.
+
+Resultado esperado:
+
+```txt
+La persona inscrita puede acceder a una vista informativa de su perfil y estado general.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 16 - Portal persona inscrita
+```
+
+Insertar captura aquí.
+
+---
+
+## 17. Base de datos en phpMyAdmin
+
+Se revisó la base de datos desde phpMyAdmin.
+
+Base de datos utilizada:
+
+```txt
+proviemplea_api_grupal
+```
+
+Tablas principales revisadas:
+
+- Talentos.
+- Empresas.
+- SolicitudContactos.
+- Seguimientos.
+- Catalogos.
+- UsuarioSistemas.
+- SequelizeMeta.
+
+Resultado esperado:
+
+```txt
+Las tablas se encuentran creadas y con datos de prueba cargados.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 17 - Base de datos en phpMyAdmin
+```
+
+Insertar captura aquí.
+
+---
+
+## 18. Pruebas de seguridad y roles
+
+Se validó que el sistema trabaje con roles diferenciados:
+
+- Administrador municipal.
+- Empresa.
+- Persona inscrita.
+
+Cada rol accede a vistas específicas según sus permisos.
+
+Resultado esperado:
+
+```txt
+Los usuarios solo visualizan las opciones correspondientes a su rol.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 18 - Navegación por rol
+```
+
+Insertar captura aquí.
+
+---
+
+## 19. Pruebas de contacto protegido
+
+Se validó que los datos personales del talento no se muestran directamente durante la búsqueda de perfiles.
+
+Los datos de contacto solo se liberan cuando:
+
+- Existe una solicitud de contacto.
+- La solicitud fue aprobada por la Municipalidad.
+- El usuario tiene permisos para consultar la solicitud.
+
+Resultado esperado:
+
+```txt
+El sistema protege los datos personales hasta que exista autorización municipal.
+```
+
+**Evidencia sugerida:**
+
+```txt
+Captura 19 - Contacto protegido / contacto autorizado
+```
+
+Insertar captura aquí.
+
+---
+
+## 20. Resumen de resultados
+
+| Prueba | Resultado |
+|---|---|
+| Backend levantado | Correcto |
+| Swagger funcionando | Correcto |
+| Frontend levantado | Correcto |
+| Login admin | Correcto |
+| Login empresa | Correcto |
+| Login persona inscrita | Correcto |
+| Panel administrador | Correcto |
+| Portal empresa | Correcto |
+| Portal persona inscrita | Correcto |
+| CV Ciego | Correcto |
+| Contacto autorizado | Correcto |
+| Base de datos conectada | Correcto |
+
+---
+
+## 21. Conclusión de pruebas
+
+Las pruebas realizadas permitieron confirmar que el sistema ProviEmplea funciona correctamente en ambiente local.
+
+Se validó la conexión entre frontend y backend, el inicio de sesión por roles, la gestión de módulos principales, la lógica de CV Ciego y el acceso controlado a datos personales mediante aprobación municipal.
