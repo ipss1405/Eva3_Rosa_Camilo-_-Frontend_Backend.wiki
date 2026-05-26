@@ -53,13 +53,17 @@ http://localhost:3000/api-docs/
 
 Swagger permite revisar los endpoints documentados del backend y validar las operaciones principales.
 
-**Evidencia sugerida:**
+**Evidencia:**
 
 ```txt
 Captura 02 - Swagger UI abierto
 ```
-
-Insertar captura aquí.
+<img width="966" height="583" alt="image" src="https://github.com/user-attachments/assets/87ec46a9-d523-42ad-be40-cda44108ffd5" />
+<img width="965" height="412" alt="image" src="https://github.com/user-attachments/assets/18d51846-9b8a-4a55-a5d3-e0604db38c76" />
+<img width="1001" height="396" alt="image" src="https://github.com/user-attachments/assets/83f3db8c-5907-4e4e-8934-ba23ff8c46e6" />
+<img width="785" height="393" alt="image" src="https://github.com/user-attachments/assets/915b0206-6849-4c05-bb30-21b1e0877228" />
+<img width="825" height="391" alt="image" src="https://github.com/user-attachments/assets/4fd9f999-e387-4326-8440-f25b162341ee" />
+<img width="765" height="360" alt="image" src="https://github.com/user-attachments/assets/6302e725-c404-4709-8422-eef3f86a6986" />
 
 ---
 
