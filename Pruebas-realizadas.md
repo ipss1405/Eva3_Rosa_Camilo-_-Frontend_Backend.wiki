@@ -111,8 +111,7 @@ Esta pantalla permite acceder al inicio de sesión del sistema.
 ```txt
 Captura 04 - Página inicial del frontend
 ```
-
-Insertar captura aquí.
+<img width="1271" height="673" alt="image" src="https://github.com/user-attachments/assets/6133dc35-4375-4965-bb08-e112a719ea50" />
 
 ---
 
@@ -132,13 +131,12 @@ Resultado esperado:
 Cada usuario ingresa al panel correspondiente según su rol.
 ```
 
-**Evidencia sugerida:**
+**Evidencia:**
 
 ```txt
 Captura 05 - Login del sistema
 ```
-
-Insertar captura aquí.
+<img width="1349" height="646" alt="image" src="https://github.com/user-attachments/assets/b1f594da-fc00-4f68-b0b6-15b7e3a1dcc8" />
 
 ---
 
