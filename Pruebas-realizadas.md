@@ -87,13 +87,12 @@ Resultado esperado:
 http://localhost:5173
 ```
 
-**Evidencia sugerida:**
+**Evidencia :**
 
 ```txt
 Captura 03 - Frontend ejecutándose en terminal
 ```
-
-Insertar captura aquí.
+<img width="840" height="253" alt="image" src="https://github.com/user-attachments/assets/73fb99fa-797c-424d-9790-cc1214e8d344" />
 
 ---
 
