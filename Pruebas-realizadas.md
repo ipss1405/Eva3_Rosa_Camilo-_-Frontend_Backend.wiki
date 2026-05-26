@@ -512,13 +512,18 @@ Resultado esperado:
 Los usuarios solo visualizan las opciones correspondientes a su rol.
 ```
 
-**Evidencia sugerida:**
+**Evidencia:**
 
 ```txt
 Captura 18 - Navegación por rol
 ```
+La seguridad por roles se validó mediante las capturas anteriores de los tres accesos principales:
 
-Insertar captura aquí.
+- Captura 06: Panel administrador.
+- Captura 11: Portal empresa.
+- Captura 16: Portal persona inscrita.
+
+Estas evidencias muestran que cada usuario accede únicamente a las vistas correspondientes a su rol.
 
 ---
 
@@ -543,8 +548,7 @@ El sistema protege los datos personales hasta que exista autorización municipal
 ```txt
 Captura 19 - Contacto protegido / contacto autorizado
 ```
-
-Insertar captura aquí.
+<img width="1203" height="494" alt="image" src="https://github.com/user-attachments/assets/2c3f8ba1-039f-435f-acff-d5086404c7fa" />
 
 ---
 
