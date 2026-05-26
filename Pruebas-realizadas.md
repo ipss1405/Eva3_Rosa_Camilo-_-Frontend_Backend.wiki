@@ -89,7 +89,7 @@ Endpoints validados:
 <img width="870" height="490" alt="image" src="https://github.com/user-attachments/assets/48f427f5-21ff-42c6-a883-1648c4302926" />
 <img width="870" height="490" alt="image" src="https://github.com/user-attachments/assets/48f427f5-21ff-42c6-a883-1648c4302926" />
 
-Se validaron endpoints principales desde Swagger UI mediante la opción Try it out y Execute, obteniendo respuestas 200 OK desde el backend. Las operaciones de creación, edición, aprobación y consulta también fueron validadas desde el frontend, ya que las pantallas consumen directamente los endpoints de la API mediante Fetch API.
+# Se validaron endpoints principales desde Swagger UI mediante la opción Try it out y Execute, obteniendo respuestas 200 OK desde el backend. Las operaciones de creación, edición, aprobación y consulta también fueron validadas desde el frontend, ya que las pantallas consumen directamente los endpoints de la API mediante Fetch API.
 ---
 
 ## 3. Frontend levantado correctamente
