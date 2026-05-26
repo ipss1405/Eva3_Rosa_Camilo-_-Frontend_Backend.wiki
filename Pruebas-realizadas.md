@@ -163,8 +163,7 @@ Desde este rol se revisaron los módulos:
 ```txt
 Captura 06 - Panel administrador
 ```
-
-Insertar captura aquí.
+<img width="1304" height="653" alt="image" src="https://github.com/user-attachments/assets/3e24b3e0-87e0-4501-96e7-d51549e8fe77" />
 
 ---
 
@@ -187,13 +186,12 @@ Resultado esperado:
 El administrador puede gestionar perfiles laborales de personas inscritas.
 ```
 
-**Evidencia sugerida:**
+**Evidencia:**
 
 ```txt
 Captura 07 - Módulo Talentos
 ```
-
-Insertar captura aquí.
+<img width="1139" height="449" alt="image" src="https://github.com/user-attachments/assets/1df89218-50bd-451b-ac87-817167c2c8cb" />
 
 ---
 
@@ -221,8 +219,7 @@ El administrador puede gestionar empresas participantes del sistema.
 ```txt
 Captura 08 - Módulo Empresas
 ```
-
-Insertar captura aquí.
+<img width="1144" height="455" alt="image" src="https://github.com/user-attachments/assets/dc573dfe-4643-4c87-a18f-12f9860e13e0" />
 
 ---
 
@@ -243,13 +240,12 @@ Resultado esperado:
 El administrador municipal puede aprobar o rechazar solicitudes de contacto.
 ```
 
-**Evidencia sugerida:**
+**Evidencia :**
 
 ```txt
 Captura 09 - Módulo Solicitudes
 ```
-
-Insertar captura aquí.
+<img width="1153" height="517" alt="image" src="https://github.com/user-attachments/assets/5cd953a2-1442-4caf-be9c-d06583b9fe28" />
 
 ---
 
@@ -275,8 +271,7 @@ El sistema permite registrar avances del proceso laboral como bitácora.
 ```txt
 Captura 10 - Módulo Seguimientos
 ```
-
-Insertar captura aquí.
+<img width="1094" height="517" alt="image" src="https://github.com/user-attachments/assets/522fc0bf-5fb5-4275-b474-7d54534fae85" />
 
 ---
 
