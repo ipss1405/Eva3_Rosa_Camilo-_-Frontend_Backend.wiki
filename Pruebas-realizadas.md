@@ -297,8 +297,7 @@ Desde este rol se revisaron los módulos:
 ```txt
 Captura 11 - Portal empresa
 ```
-
-Insertar captura aquí.
+<img width="1324" height="633" alt="image" src="https://github.com/user-attachments/assets/e9b9a78e-1a51-4907-85c3-d8e7d3bbb5f8" />
 
 ---
 
@@ -339,8 +338,7 @@ La empresa puede revisar perfiles laborales bajo modalidad de CV Ciego.
 ```txt
 Captura 12 - Buscar talentos con CV Ciego
 ```
-
-Insertar captura aquí.
+<img width="1172" height="494" alt="image" src="https://github.com/user-attachments/assets/50f11e65-aa5e-43cf-9e0f-704493916015" />
 
 ---
 
@@ -361,8 +359,7 @@ También se validó que el sistema controle solicitudes duplicadas pendientes pa
 ```txt
 Captura 13 - Solicitud de contacto enviada
 ```
-
-Insertar captura aquí.
+<img width="1230" height="483" alt="image" src="https://github.com/user-attachments/assets/67d1ad61-b19a-4cda-80f6-18558a3e378a" />
 
 ---
 
@@ -393,8 +390,7 @@ La empresa puede revisar el avance de sus solicitudes sin modificar decisiones m
 ```txt
 Captura 14 - Mis solicitudes de empresa
 ```
-
-Insertar captura aquí.
+<img width="1084" height="497" alt="image" src="https://github.com/user-attachments/assets/12013d86-c807-4b15-b764-f1844ff57386" />
 
 ---
 
@@ -419,8 +415,7 @@ El contacto solo se muestra si la solicitud está aprobada.
 ```txt
 Captura 15 - Contacto autorizado visible
 ```
-
-Insertar captura aquí.
+<img width="1174" height="476" alt="image" src="https://github.com/user-attachments/assets/54f9d994-65e9-4055-830c-048be599fab8" />
 
 ---
 
@@ -452,8 +447,7 @@ La persona inscrita puede acceder a una vista informativa de su perfil y estado 
 ```txt
 Captura 16 - Portal persona inscrita
 ```
-
-Insertar captura aquí.
+<img width="1258" height="655" alt="image" src="https://github.com/user-attachments/assets/df56adcd-1eb2-4429-830a-75551f46c292" />
 
 ---
 
@@ -488,8 +482,17 @@ Las tablas se encuentran creadas y con datos de prueba cargados.
 ```txt
 Captura 17 - Base de datos en phpMyAdmin
 ```
+<img width="1341" height="312" alt="image" src="https://github.com/user-attachments/assets/7fc6b770-84af-4a2b-99b3-78dcb506f110" />
 
-Insertar captura aquí.
+<img width="1280" height="398" alt="image" src="https://github.com/user-attachments/assets/72b85323-7854-4fb6-9708-a7df695028d8" />
+<img width="1090" height="532" alt="image" src="https://github.com/user-attachments/assets/3d2e6eeb-0b4d-4640-8dbe-b87b721e607d" />
+<img width="1039" height="169" alt="image" src="https://github.com/user-attachments/assets/f5daddf2-99fe-4c34-8c93-d0f7a2b6792b" />
+
+<img width="1065" height="537" alt="image" src="https://github.com/user-attachments/assets/87e3c436-8a5d-4bd5-9f37-1fec8fbd5105" />
+<img width="1053" height="505" alt="image" src="https://github.com/user-attachments/assets/fdad2873-7fd7-4128-96f3-ec57c2bf2b97" />
+<img width="1015" height="543" alt="image" src="https://github.com/user-attachments/assets/297f63da-ceab-442e-86a1-eed5743919a1" />
+<img width="966" height="374" alt="image" src="https://github.com/user-attachments/assets/40754dd4-9eb0-4f9c-86d5-825d534ca57c" />
+<img width="970" height="503" alt="image" src="https://github.com/user-attachments/assets/5fff6f3f-18fb-4a89-b249-fd55a8e6759a" />
 
 ---
 
