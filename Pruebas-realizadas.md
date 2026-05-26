@@ -66,6 +66,31 @@ Captura 02 - Swagger UI abierto
 <img width="765" height="360" alt="image" src="https://github.com/user-attachments/assets/6302e725-c404-4709-8422-eef3f86a6986" />
 
 ---
+### Validación de endpoints desde Swagger
+
+Además de verificar que Swagger UI cargara correctamente, se probaron endpoints principales usando la opción **Try it out** y **Execute**, obteniendo respuestas correctas desde el backend.
+
+Endpoints validados:
+
+- GET `/api/talentos`
+<img width="718" height="453" alt="image" src="https://github.com/user-attachments/assets/8a36f4e3-3b63-4d30-938a-2efe2efff4bc" />
+<img width="718" height="453" alt="image" src="https://github.com/user-attachments/assets/8a36f4e3-3b63-4d30-938a-2efe2efff4bc" />
+
+- GET `/api/empresas`
+<img width="1100" height="456" alt="image" src="https://github.com/user-attachments/assets/bcf41e40-cf07-4cd4-87ba-48d5cb7152b9" />
+<img width="1100" height="456" alt="image" src="https://github.com/user-attachments/assets/bcf41e40-cf07-4cd4-87ba-48d5cb7152b9" />
+
+- GET `/api/solicitudes`
+<img width="914" height="440" alt="image" src="https://github.com/user-attachments/assets/dc4d16c4-5649-4f27-8932-f481435b55c3" />
+<img width="914" height="440" alt="image" src="https://github.com/user-attachments/assets/dc4d16c4-5649-4f27-8932-f481435b55c3" />
+
+- GET `/api/seguimientos`
+
+<img width="870" height="490" alt="image" src="https://github.com/user-attachments/assets/48f427f5-21ff-42c6-a883-1648c4302926" />
+<img width="870" height="490" alt="image" src="https://github.com/user-attachments/assets/48f427f5-21ff-42c6-a883-1648c4302926" />
+
+Se validaron endpoints principales desde Swagger UI mediante la opción Try it out y Execute, obteniendo respuestas 200 OK desde el backend. Las operaciones de creación, edición, aprobación y consulta también fueron validadas desde el frontend, ya que las pantallas consumen directamente los endpoints de la API mediante Fetch API.
+---
 
 ## 3. Frontend levantado correctamente
 
