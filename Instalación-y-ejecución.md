@@ -266,3 +266,213 @@ Frontend:
 ```txt
 http://localhost:5173
 ```
+
+## Recomendaciones para evitar errores comunes
+
+Esta sección reúne recomendaciones para evitar errores comunes al configurar y ejecutar el backend del proyecto ProviEmplea.
+
+Estas indicaciones son importantes porque el backend requiere variables de entorno, conexión a base de datos y ejecución desde el directorio correcto.
+
+---
+
+### 1. Archivo `.env` obligatorio en ambiente local
+
+El backend requiere un archivo `.env` dentro de la carpeta:
+
+```txt
+eva3-backend-main/src/
+```
+
+Este archivo se utiliza para configurar variables necesarias del servidor, especialmente la clave usada para generar y validar tokens JWT.
+
+El archivo `.env` real debe existir solo en el computador local y **no debe subirse al repositorio GitHub**.
+
+El repositorio incluye un archivo de referencia llamado:
+
+```txt
+.env.example
+```
+
+Ejemplo de contenido del archivo `.env.example`:
+
+```env
+PORT=3000
+JWT_SECRET=reemplazar_con_una_clave_secreta_larga
+JWT_EXPIRES_IN=8h
+NODE_ENV=development
+```
+
+Para ejecutar el backend en otro computador, se debe crear manualmente un archivo `.env` tomando como referencia el contenido de `.env.example`.
+
+**Evidencia:**
+
+```txt
+CAPTURA XX - Verificación de archivos .env y .env.example en la carpeta src
+```
+
+<img width="921" height="323" alt="image" src="https://github.com/user-attachments/assets/b93b6cee-2fbd-426c-a78d-41abcbc95c07" />
+
+
+```powershell
+Get-ChildItem -Force .env*
+```
+
+---
+
+### 2. Contenido del archivo `.env.example`
+
+Se verificó que el archivo `.env.example` contenga las variables necesarias para orientar la configuración local del backend.
+
+**Evidencia:**
+
+```txt
+CAPTURA XX - Contenido del archivo .env.example
+```
+
+<img width="921" height="172" alt="image" src="https://github.com/user-attachments/assets/81032c0f-5d47-4819-b855-52661ae91008" />
+
+
+```powershell
+Get-Content .env.example
+```
+
+---
+
+### 3. Base de datos requerida
+
+Sequelize no crea automáticamente la base de datos principal.
+
+Antes de ejecutar migraciones, debe existir en MySQL una base de datos con el nombre:
+
+```txt
+proviemplea_api_grupal
+```
+
+Esta base se puede crear desde phpMyAdmin, usando XAMPP.
+
+Recomendación:
+
+```txt
+Cotejamiento: utf8mb4_general_ci
+```
+
+---
+
+### 4. Directorio correcto para ejecutar el backend
+
+Los comandos del backend deben ejecutarse desde la carpeta:
+
+```txt
+eva3-backend-main/src/
+```
+
+No se deben ejecutar desde la raíz `eva3-backend-main/`, ya que el servidor principal se encuentra dentro de `src`.
+
+Comandos principales:
+
+```bash
+cd eva3-backend-main/src
+npm install
+npm start
+```
+
+**Evidencia:**
+
+```txt
+CAPTURA XX - Backend levantado correctamente desde la carpeta src
+```
+
+<img width="710" height="453" alt="image" src="https://github.com/user-attachments/assets/ad34cb4c-a484-468d-ac63-3abbbd9d6d36" />
+
+
+```powershell
+npm.cmd start
+```
+
+La captura debe mostrar que el servidor se ejecuta correctamente y que existe conexión con MySQL.
+
+---
+
+### 5. Comandos de Sequelize
+
+Los comandos de Sequelize también deben ejecutarse desde:
+
+```txt
+eva3-backend-main/src/
+```
+
+Comandos usados para preparar la base de datos en un ambiente nuevo:
+
+```bash
+npx sequelize-cli db:migrate
+npx sequelize-cli db:seed:all
+```
+
+Sin embargo, si la base de datos ya está creada y cargada, **no se recomienda ejecutar nuevamente migraciones o seeders**, salvo que se quiera reiniciar el ambiente de pruebas.
+
+Para revisar el estado de las migraciones sin modificar la base de datos, se puede usar:
+
+```bash
+npx.cmd sequelize-cli db:migrate:status
+```
+
+**Evidencia opcional:**
+
+```txt
+CAPTURA XX - Estado de migraciones Sequelize
+```
+<img width="921" height="414" alt="image" src="https://github.com/user-attachments/assets/99d34c7b-4fe7-4532-af53-9e00dbd26068" />
+<img width="919" height="305" alt="image" src="https://github.com/user-attachments/assets/6244ba27-a32c-4485-887d-2c70c04248b8" />
+
+
+
+```powershell
+npx.cmd sequelize-cli db:migrate:status
+```
+
+---
+
+### 6. Directorio correcto para ejecutar el frontend
+
+Los comandos del frontend deben ejecutarse desde la carpeta:
+
+```txt
+eva3-frontend-main/
+```
+
+Comandos principales:
+
+```bash
+cd eva3-frontend-main
+npm install
+npm run dev
+```
+
+El frontend se ejecuta en ambiente local mediante Vite.
+
+---
+
+### 7. Resumen de ubicaciones importantes
+
+| Acción | Directorio |
+|---|---|
+| Instalar dependencias del backend | `eva3-backend-main/src/` |
+| Ejecutar backend | `eva3-backend-main/src/` |
+| Ejecutar migraciones Sequelize | `eva3-backend-main/src/` |
+| Ejecutar seeders Sequelize | `eva3-backend-main/src/` |
+| Instalar dependencias del frontend | `eva3-frontend-main/` |
+| Ejecutar frontend | `eva3-frontend-main/` |
+
+---
+
+### 8. Recomendación final
+
+No se debe subir al repositorio el archivo `.env` real.
+
+El archivo que sí debe mantenerse en GitHub es:
+
+```txt
+.env.example
+```
+
+Este archivo sirve como guía para que otro integrante del equipo pueda crear su propio `.env` local y ejecutar correctamente el backend.
